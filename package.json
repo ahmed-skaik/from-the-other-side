@@ -1,0 +1,20 @@
+{
+  "name": "from-the-other-side",
+  "version": "1.0.0",
+  "description": "A platform for sharing ghostly encounters",
+  "homepage": "https://github.com/ahmed-skaik/from-the-other-side#readme",
+  "bugs": {
+    "url": "https://github.com/ahmed-skaik/from-the-other-side/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmed-skaik/from-the-other-side.git"
+  },
+  "license": "ISC",
+  "author": "Ahmed Skaik",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
